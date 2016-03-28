@@ -1,1 +1,1 @@
-Welcome to the DIMLI wiki!
+Welcome to the wiki for *dimli*
